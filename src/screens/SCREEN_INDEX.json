@@ -1,0 +1,56 @@
+[
+  {
+    "screenId": "cbce12978ef644ce8ad828f96d2357a7",
+    "title": "Fotoğraf Galerisi PRD",
+    "componentName": "FotografGalerisiPrd",
+    "file": "src/screens/FotografGalerisiPrd.tsx",
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0
+  },
+  {
+    "screenId": "1887a5a7ad80426b97bdd3d85550748d",
+    "title": "Fotoğraf Yükle",
+    "componentName": "FotografYukle",
+    "file": "src/screens/FotografYukle.tsx",
+    "buttons": 4,
+    "inputs": 2,
+    "links": 7
+  },
+  {
+    "screenId": "8d9ea56c3dd741b2ae1256cc693737d9",
+    "title": "Slayt Gösterisi",
+    "componentName": "SlaytGosterisi",
+    "file": "src/screens/SlaytGosterisi.tsx",
+    "buttons": 3,
+    "inputs": 0,
+    "links": 0
+  },
+  {
+    "screenId": "f3fcf3b292624e53a04a2b40c5400832",
+    "title": "Fotoğraf Detayı",
+    "componentName": "FotografDetayi",
+    "file": "src/screens/FotografDetayi.tsx",
+    "buttons": 7,
+    "inputs": 1,
+    "links": 1
+  },
+  {
+    "screenId": "c6341b4bed264240aee731517fa5ea29",
+    "title": "Silme Onayı",
+    "componentName": "SilmeOnayi",
+    "file": "src/screens/SilmeOnayi.tsx",
+    "buttons": 3,
+    "inputs": 0,
+    "links": 3
+  },
+  {
+    "screenId": "e640c5180ab245998452693760c8e673",
+    "title": "Galeri Ekranı",
+    "componentName": "GaleriEkrani",
+    "file": "src/screens/GaleriEkrani.tsx",
+    "buttons": 9,
+    "inputs": 1,
+    "links": 7
+  }
+]
