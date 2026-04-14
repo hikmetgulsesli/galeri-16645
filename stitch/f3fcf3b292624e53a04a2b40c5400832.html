@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ffb4ab",
+                        "secondary": "#b1c6f9",
+                        "surface-container-high": "#222a3d",
+                        "surface-container": "#171f33",
+                        "primary-container": "#4d8eff",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-container": "#461f00",
+                        "inverse-surface": "#dae2fd",
+                        "on-primary-fixed": "#001a42",
+                        "on-secondary-fixed-variant": "#304671",
+                        "surface-variant": "#2d3449",
+                        "on-secondary": "#182f59",
+                        "background": "#0b1326",
+                        "surface-container-low": "#131b2e",
+                        "outline-variant": "#424754",
+                        "tertiary": "#ffb786",
+                        "surface-container-lowest": "#060e20",
+                        "surface": "#0b1326",
+                        "outline": "#8c909f",
+                        "primary": "#adc6ff",
+                        "primary-fixed-dim": "#adc6ff",
+                        "primary-fixed": "#d8e2ff",
+                        "inverse-primary": "#005ac2",
+                        "surface-container-highest": "#2d3449",
+                        "tertiary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#001a42",
+                        "on-background": "#dae2fd",
+                        "on-primary": "#002e6a",
+                        "surface-tint": "#adc6ff",
+                        "surface-dim": "#0b1326",
+                        "inverse-on-surface": "#283044",
+                        "tertiary-container": "#df7412",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#004395",
+                        "on-tertiary-fixed": "#311400",
+                        "surface-bright": "#31394d",
+                        "secondary-fixed-dim": "#b1c6f9",
+                        "secondary-container": "#304671",
+                        "on-surface-variant": "#c2c6d6",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "on-primary-container": "#00285d",
+                        "error-container": "#93000a",
+                        "on-surface": "#dae2fd",
+                        "on-tertiary": "#502400",
+                        "on-secondary-container": "#9fb5e7",
+                        "secondary-fixed": "#d8e2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "1rem",
+                        "xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0b1326;
+            color: #dae2fd;
+        }
+        .glass-panel {
+            background: rgba(11, 19, 38, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-container/30">
+<!-- Top Navigation (Contextual suppression for Focus Mode) -->
+<nav class="fixed top-0 w-full z-50 bg-[#0B1326]/80 backdrop-blur-md shadow-xl shadow-blue-900/5">
+<div class="flex justify-between items-center px-8 py-4 max-w-[1920px] mx-auto">
+<div class="flex items-center gap-6">
+<a class="flex items-center gap-2 group transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-primary group-hover:-translate-x-1 transition-transform">arrow_back</span>
+<span class="font-headline font-bold tracking-tighter text-blue-500 dark:text-blue-400 text-2xl">Küratör</span>
+</a>
+<div class="hidden md:flex gap-6 items-center border-l border-slate-800/50 pl-6">
+<span class="text-slate-400 font-label text-sm">Galeriye Dön</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-blue-500/10 text-slate-400 transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="p-2 rounded-full hover:bg-blue-500/10 text-slate-400 transition-colors">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="min-h-screen pt-24 pb-12 px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 max-w-[1920px] mx-auto">
+<!-- Large Photo Display Section -->
+<section class="lg:col-span-8 flex flex-col gap-6">
+<div class="relative group aspect-[4/3] w-full overflow-hidden rounded-xl bg-surface-container-low flex items-center justify-center">
+<img alt="Sanat Eseri" class="w-full h-full object-cover shadow-2xl transition-transform duration-700 group-hover:scale-105" data-alt="Cinematic wide shot of a misty pine forest at twilight with deep blue tones and ethereal light filtering through the trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaA19iuZ61MA1mp8u0rLNULVpWGfhRgz_IXiiF5nr7j6jpD0VrB91ewOSBtaFUi-64Po45iyRTpXzvZxfZVN-wph8PreLcYKRC4DWwu5IV26tmhbrtBwj3jW9nF3JTOIbjMzN-Os4AVK72AZbPnBL7l4oHssAQsge_srkajhtbNzCd8fkkrnxbqkObtvC0jaRwShZaSu6ZfG8kk6k6_KbD1Rl_fAo65EZ6uOJ7K_PJIykBra2_ID_7TQIw0e6T8DhpgzHA3moKLDKO"/>
+<!-- Image Overlay Controls -->
+<div class="absolute bottom-6 left-6 flex gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="glass-panel px-4 py-2 rounded-lg flex items-center gap-2 text-sm font-medium border border-white/10">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                        Tam Ekran
+                    </button>
+</div>
+</div>
+<!-- Metadata/Exif Details (Subtle) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 px-2">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-headline mb-1">Diyafram</span>
+<span class="text-on-surface text-sm font-medium">f/2.8</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-headline mb-1">Enstantane</span>
+<span class="text-on-surface text-sm font-medium">1/250s</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-headline mb-1">ISO</span>
+<span class="text-on-surface text-sm font-medium">400</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-500 font-headline mb-1">Konum</span>
+<span class="text-on-surface text-sm font-medium">Artvin, Türkiye</span>
+</div>
+</div>
+</section>
+<!-- Editing Sidebar -->
+<aside class="lg:col-span-4">
+<div class="bg-surface-container-low rounded-xl p-8 sticky top-28 flex flex-col gap-8 shadow-2xl shadow-black/20">
+<div class="space-y-1">
+<h2 class="text-2xl font-headline font-bold text-on-surface tracking-tight">Detayları Düzenle</h2>
+<p class="text-sm text-on-surface-variant">Bu fotoğrafın küratör bilgilerini güncelleyin.</p>
+</div>
+<div class="space-y-6">
+<!-- Title Input -->
+<div class="space-y-2">
+<label class="text-xs font-headline uppercase tracking-widest text-slate-400 ml-1" for="title">Başlık</label>
+<input class="w-full bg-surface-container-high border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary/50 transition-all placeholder:text-slate-600" id="title" type="text" value="Sisli Dağ Yolu"/>
+</div>
+<!-- Description Input -->
+<div class="space-y-2">
+<label class="text-xs font-headline uppercase tracking-widest text-slate-400 ml-1" for="desc">Açıklama</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-lg p-4 text-on-surface focus:ring-2 focus:ring-primary/50 transition-all resize-none placeholder:text-slate-600" id="desc" rows="5">2023 yaz serisinden özel bir seçki. Karadeniz'in derinliklerinde çekilen bu kare, doğanın melankolik yüzünü yansıtıyor.</textarea>
+</div>
+<!-- Tags -->
+<div class="space-y-3">
+<span class="text-xs font-headline uppercase tracking-widest text-slate-400 ml-1">Kategoriler</span>
+<div class="flex flex-wrap gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium border border-outline-variant/20">Doğa</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium border border-outline-variant/20">Manzara</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full text-xs font-medium border border-outline-variant/20">+ Ekle</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-6 border-t border-slate-800/50 flex flex-col gap-3">
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all hover:brightness-110 active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+                        Kaydet
+                    </button>
+<button class="w-full bg-transparent text-error hover:bg-error/10 py-4 rounded-lg font-medium flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">delete_forever</span>
+                        Sil
+                    </button>
+</div>
+</div>
+</aside>
+</main>
+<!-- Success Toast Notification Example (Visible by default for demonstration as requested) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[60]">
+<div class="bg-surface-container-highest border border-outline-variant/30 text-on-surface px-6 py-4 rounded-xl shadow-2xl flex items-center gap-4 animate-in fade-in slide-in-from-bottom-4 duration-500">
+<div class="bg-error/20 p-2 rounded-full">
+<span class="material-symbols-outlined text-error text-[20px]">delete</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-sm">İşlem Başarılı</span>
+<p class="text-xs text-on-surface-variant">Fotoğraf silindi</p>
+</div>
+<button class="ml-4 text-xs font-bold text-primary hover:text-primary-fixed uppercase tracking-widest">Geri Al</button>
+<div class="h-8 w-[1px] bg-slate-700 ml-2"></div>
+<button class="p-1 hover:bg-white/10 rounded-full">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Background Decoration -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 opacity-30 pointer-events-none overflow-hidden">
+<div class="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[40%] h-[40%] bg-tertiary/10 blur-[120px] rounded-full"></div>
+</div>
+</body></html>
